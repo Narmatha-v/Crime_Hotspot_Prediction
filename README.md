@@ -153,7 +153,7 @@ Each alert contains:
 - Risk Level
 - Alert Message
 
-Alert message:
+Alert message: 
 
 > High crime risk detected. Police monitoring recommended.
 
